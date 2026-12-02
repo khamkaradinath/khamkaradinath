@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Hi, I'm Adinath Khamkar 👋<br><br>### AI Engineer | Backend Developer | Python | FastAPI | LLMs<br><br>AI Engineer with **3+ years of experience** building AI-powered applications and scalable backend systems.<br><br>### 🚀 About Me<br>- 🤖 Building LLM, RAG, and AI Agent applications.<br>- 🧠 Exploring Agentic AI, MCP, and Semantic Memory.<br>- 🎙️ Working with Voice AI, LiveKit, and WebRTC.<br>- ⚙️ Developing backend systems using Python and FastAPI.<br>- 🐳 Experienced with Docker, AWS, and CI/CD.<br>- 🔐 Interested in system design, API security, and scalable architectures.<br><br>### 💻 Tech Stack<br>- **Languages:** Python, JavaScript, SQL<br>- **AI:** LLMs, RAG, LangChain, LangGraph, MCP, OpenAI<br>- **Backend:** FastAPI, REST APIs, Async Programming<br>- **Frontend:** React.js, Vite<br>- **Databases:** PostgreSQL, MongoDB, Milvus, Qdrant<br>- **DevOps:** Docker, AWS, GitHub Actions, Nginx<br><br>### 🤝 Connect With Me<br>- **LinkedIn:** [adukhamkar](https://linkedin.com/in/adukhamkar)<br>- **GitHub:** [khamkaradinath](https://github.com/khamkaradinath)<br>- **Email:** adinath.n.khamkar@gmailcom<br><br>---<br><br>⭐ *Building intelligent systems, one project at a time.*
+# Hi, I'm Adinath Khamkar 👋<br><br>### AI Engineer | Backend Developer<br><br>🚀 AI Engineer with **3+ years of experience** building intelligent applications and scalable backend systems.<br><br>- 🤖 LLMs, RAG, AI Agents & MCP<br>- ⚙️ Python, FastAPI & React<br>- 🧠 LangChain, LangGraph & OpenAI<br>- 🗄️ PostgreSQL, MongoDB & Vector DBs<br>- 🐳 Docker, AWS & CI/CD<br>- 🎙️ Voice AI, LiveKit & WebRTC<br><br>### 🤝 Connect With Me<br><br>- [LinkedIn](https://linkedin.com/in/adukhamkar)<br>- [GitHub](https://github.com/khamkaradinath)<br>- Email: adinath.n.khamkar@gmailcom<br><br>⭐ *Building intelligent systems with AI.*
 
 
 # 💻 Tech Stack:
@@ -8,6 +8,9 @@
 ![](https://github-readme-stats.shion.dev/api?username=khamkaradinath&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=khamkaradinath&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=khamkaradinath&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=khamkaradinath&theme=dark&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
